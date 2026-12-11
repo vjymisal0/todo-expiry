@@ -1,6 +1,7 @@
 {
   "name": "todo-expiry",
-  "version": "0.1.2",
+  "version": "0.1.3",
+  "funding": "https://github.com/sponsors/vjymisal0",
   "description": "Fail CI when TODO/FIXME comments with due dates expire.",
   "type": "module",
   "bin": {

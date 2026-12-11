@@ -55,3 +55,7 @@ npx todo-expiry test --today 2026-01-01
 ## Limitations
 
 It reports comment deadlines; it does not track tickets or project-management systems.
+
+## Support
+
+[Sponsor this project on GitHub](https://github.com/sponsors/vjymisal0).
