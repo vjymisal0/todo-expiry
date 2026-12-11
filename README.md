@@ -1,5 +1,10 @@
 # todo-expiry
 
+[![npm version](https://img.shields.io/npm/v/todo-expiry.svg)](https://www.npmjs.com/package/todo-expiry)
+[![npm downloads](https://img.shields.io/npm/dm/todo-expiry.svg)](https://www.npmjs.com/package/todo-expiry)
+[![CI](https://github.com/vjymisal0/todo-expiry/actions/workflows/ci.yml/badge.svg)](https://github.com/vjymisal0/todo-expiry/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Fail CI when `TODO` or `FIXME` comments with due dates expire.
 
 No dependencies. Works across common text/code files.
