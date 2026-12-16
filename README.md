@@ -45,11 +45,7 @@ If the date is older than today, `todo-expiry` prints the file and line, then ex
 
 Normal TODO scanners list every TODO. This tool only cares about promises with dates, so teams can add temporary workarounds without letting them silently become permanent.
 
-## License
-
-MIT
-
-## API
+## CLI
 
 The `todo-expiry` CLI finds dated `TODO` and `FIXME` comments and fails when their due dates have passed.
 
@@ -60,6 +56,10 @@ npx todo-expiry test --today 2026-01-01
 ## Limitations
 
 It reports comment deadlines; it does not track tickets or project-management systems.
+
+## License
+
+MIT
 
 ## Support
 
