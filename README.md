@@ -27,9 +27,13 @@ npx todo-expiry src README.md
 // TODO[2026-01-31] remove fallback after migration
 // FIXME due: 2026-01-31 handle retry edge case
 // TODO expires 2026-01-31 delete temporary workaround
+// TODO: 2026-01-31 remove feature flag
+// TODO(vijay): 2026-01-31 or TODO(2026-01-31) or TODO [2026-01-31]
 ```
 
-If the date is older than today, `todo-expiry` prints the file and line, then exits with code `1`.
+The words `due`, `by`, `expires`, `expire` and `until` work anywhere in the comment. If a comment has several, the last date counts.
+
+If the date is before today, `todo-expiry` prints the file and line, then exits with code `1`. A comment still passes on the date itself. A date that does not exist, such as `2026-02-31`, fails as `invalid date`.
 
 ## CI example
 
@@ -52,6 +56,14 @@ The `todo-expiry` CLI finds dated `TODO` and `FIXME` comments and fails when the
 ```sh
 npx todo-expiry test --today 2026-01-01
 ```
+
+- `--today YYYY-MM-DD`, or `--today=YYYY-MM-DD`: the date to compare with. The default is today in UTC.
+- `--help`, `-h`: print the usage.
+- `--`: treat everything after it as a path.
+
+A path that does not exist or an unknown option is an error, with exit code `1`.
+
+In a folder, it reads `.js`, `.jsx`, `.ts`, `.tsx`, `.mjs`, `.cjs`, `.json`, `.md`, `.css`, `.scss`, `.html`, `.py`, `.go`, `.rs`, `.java`, `.rb`, `.php`, `.sh`, `.yml` and `.yaml` files, and skips `.git`, `node_modules`, `dist`, `build`, `coverage` and `.next`. A file you name yourself is read whatever its type.
 
 ## Limitations
 
